@@ -79,6 +79,16 @@ Run `npm test`. Version 1.0.0 contains 26 passing tests covering the fixed snaps
 
 See [docs/PUBLIC_SCOPE.md](docs/PUBLIC_SCOPE.md), [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md), and [CONTRIBUTING.md](CONTRIBUTING.md). For a source update, capture the page, record the UTC time and SHA-256, review any changed statement, and publish a new version.
 
+## Archived public dataset
+
+The qualitative public-source structure used by version 1.0.0 is also archived as a CC BY 4.0 Zenodo dataset:
+
+- Version DOI: [10.5281/zenodo.25588495](https://doi.org/10.5281/zenodo.25588495)
+- All-version concept DOI: [10.5281/zenodo.25588494](https://doi.org/10.5281/zenodo.25588494)
+- Record: [zenodo.org/records/25588495](https://zenodo.org/records/25588495)
+
+The archive contains 12 files: seven official source records, two qualitative feed routes, six review areas, ten RFQ evidence fields, and their documentation, licenses, validation scripts, and checksums. It does not contain the internal pneumatic-conveying calculation program, formulas, algorithms, numerical design criteria, control logic, customer data, or quotations from Shanghai Conque's knowledge base.
+
 ## License
 
 Original software is released under [MIT](LICENSE). The original curated public-reference catalog is released under [CC BY 4.0](DATA_LICENSE.md). Company names, trademarks, and the underlying live pages remain with their respective rights holders.
