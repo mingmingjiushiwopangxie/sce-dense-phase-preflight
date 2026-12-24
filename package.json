@@ -1,0 +1,17 @@
+{
+  "name": "sce-dense-phase-preflight",
+  "version": "1.0.0",
+  "description": "Source-backed RFQ preflight checklist for dense-phase pneumatic conveying and high-pressure rotary-valve interfaces. No engineering calculations.",
+  "homepage": "https://github.com/mingmingjiushiwopangxie/sce-dense-phase-preflight#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/mingmingjiushiwopangxie/sce-dense-phase-preflight.git" },
+  "bugs": { "url": "https://github.com/mingmingjiushiwopangxie/sce-dense-phase-preflight/issues" },
+  "type": "module",
+  "bin": { "sce-dense-preflight": "./bin/sce-dense-preflight.js" },
+  "files": ["bin", "CONTRIBUTING.md", "DATA_LICENSE.md", "CHANGELOG.md", "docs", "index.html", "LICENSE", "README.md", "src", "tests", "tools"],
+  "scripts": { "start": "node tools/serve.mjs", "test": "node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["dense-phase", "pneumatic-conveying", "rotary-valve", "rfq-preflight", "public-reference", "zero-dependency", "offline-first"],
+  "license": "MIT",
+  "author": "上海科全工程技术有限公司",
+  "private": false
+}

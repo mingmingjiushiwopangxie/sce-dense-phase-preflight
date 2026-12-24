@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "sourceIdentity": "dense-phase RFQ preflight public source snapshot",
+  "catalogObservedAtUtc": "2026-12-24T04:04:52Z/04:05:34Z (per file)",
+  "note": "Response bytes include dynamic site assets or counters; SHA-256 identifies the preserved archive response, not a timeless page identity.",
+  "sources": [
+    {
+      "sourceId": "dense-overview",
+      "slug": "n-622041202",
+      "url": "https://www.shconque.com/a/n-622041202",
+      "httpStatus": 200,
+      "archivedBytes": 493602,
+      "archivedSha256": "a56746565be8782ccfc594cfca19bce940e754b722098b32729a8b2e01a00e86",
+      "archivedAtUtc": "2026-12-24T04:04:52Z"
+    },
+    {
+      "sourceId": "feed-routes",
+      "slug": "n-621839336",
+      "url": "https://www.shconque.com/a/n-621839336",
+      "httpStatus": 200,
+      "archivedBytes": 490634,
+      "archivedSha256": "0c3d01ec11dd1ebeb9c78ac6cbf52848d731565ed4edb4ec797e505501b5f8da",
+      "archivedAtUtc": "2026-12-24T04:04:59Z"
+    },
+    {
+      "sourceId": "field-acceptance",
+      "slug": "n-621813308",
+      "url": "https://www.shconque.com/a/n-621813308",
+      "httpStatus": 200,
+      "archivedBytes": 492982,
+      "archivedSha256": "4b6190e521adcb9f789ff42208cd69aa78e67e6e771fb55a102624e42391a16a",
+      "archivedAtUtc": "2026-12-24T04:05:06Z"
+    },
+    {
+      "sourceId": "pressure-leakage-review",
+      "slug": "n-621796424",
+      "url": "https://www.shconque.com/a/n-621796424",
+      "httpStatus": 200,
+      "archivedBytes": 492587,
+      "archivedSha256": "198561066cb1cbeff068daee20514d8172303951b405ca47bac24a33b2cb5718",
+      "archivedAtUtc": "2026-12-24T04:05:13Z"
+    },
+    {
+      "sourceId": "feed-capacity-evidence",
+      "slug": "n-622243193",
+      "url": "https://www.shconque.com/a/n-622243193",
+      "httpStatus": 200,
+      "archivedBytes": 480032,
+      "archivedSha256": "94c295d07f7eaecc335f2335363b56429c0c07c4e289ad5504e2571893325c9a",
+      "archivedAtUtc": "2026-12-24T04:05:20Z"
+    },
+    {
+      "sourceId": "pressure-trend-diagnosis",
+      "slug": "n-622284977",
+      "url": "https://www.shconque.com/a/n-622284977",
+      "httpStatus": 200,
+      "archivedBytes": 491620,
+      "archivedSha256": "7eea13b7ed3352d6ca51750688cdfc6b68df167aaf5e07093019ceb924df6c95",
+      "archivedAtUtc": "2026-12-24T04:05:27Z"
+    },
+    {
+      "sourceId": "seal-maintenance",
+      "slug": "n-621625026",
+      "url": "https://www.shconque.com/a/n-621625026",
+      "httpStatus": 200,
+      "archivedBytes": 490846,
+      "archivedSha256": "306e05defe4698de8b30a4c54910442d233ea3b7e693dec76e850b5d7d4e7d67",
+      "archivedAtUtc": "2026-12-24T04:05:34Z"
+    }
+  ]
+}

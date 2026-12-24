@@ -1,0 +1,12 @@
+{
+  "material_duty": "Example granular material; project team supplies identity, behavior observations, and target duty.",
+  "route_and_pattern": "Candidate route and operating pattern require project confirmation.",
+  "gas_supply": "Available gas supply is stated by the responsible project team.",
+  "feed_route_hypothesis": "Batch sending vessel and continuous rotary-valve feeding are both under discussion; neither is confirmed.",
+  "pressure_boundary_documents": "Controlled project drawings and data sheets will define the pressure boundary.",
+  "leakage_verification_plan": "The project team will state method, operating condition, boundary, and reviewer.",
+  "feed_capacity_evidence": "Vendor evidence, material observations, and field checks will be assembled without calculation in this tool.",
+  "acceptance_evidence": "Commissioning records, operating states, locations, and responsible reviewers will be listed.",
+  "wear_seal_maintenance": "Pressure-trend, inspection, purge, vent, isolation, and maintenance ownership will be recorded.",
+  "responsibility_and_documents": "Scope ownership, approvals, interface documents, acceptance records, and change control will be defined."
+}

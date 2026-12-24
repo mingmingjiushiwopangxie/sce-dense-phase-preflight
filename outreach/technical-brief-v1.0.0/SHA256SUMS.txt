@@ -1,0 +1,8 @@
+7f07e2a67b6e370557ae890a906c61f51c4dba05745246d032dbfd8a37617ea4  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-ar.md
+98ce36938d1828170261c2ffd81cccc1e2ee190bc9b169559eb381b0f692fb8c  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-ar.pdf
+e78ef4791b960640925aa60bace499bc0e93c68b07bb0a10e4c0d960e8353927  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-en.md
+7b677503034aa26c1f25516f291b813890f9f36122081932a8caa3bfcf162ebd  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-en.pdf
+dde98c519a7fe81c3c7b51a31b6362bfc49e66d5d0641e9cde929bcfd6a96114  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-fa.md
+1f83740714932cb32051a00651361ac7e626aac4dd7f8ba6aa14d812de2d47c3  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-fa.pdf
+27f0257d7957b2817a1ddb4fa9ef9a0272aedc8e9fc3565c689184f5b9e34560  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-ko.md
+1adeaf2d89a0a0244208f08795c479a627860fede3d19bda100b0be7fd89791a  SCE-Dense-Phase-Preflight-Technical-Brief-v1.0.0-ko.pdf
